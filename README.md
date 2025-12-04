@@ -10,17 +10,9 @@
 
 You can watch the full authentication flow walkthrough here:
 
-➡️ **[Watch the Entra–Okta Federation Demo](https://drive.google.com/file/d/17gbuT1lgp1bEgJx6FCS_MepnemAq2nE2/view?usp=sharing)**
+[![Entra–Okta Federation Demo](https://img.shields.io/badge/Watch%20Demo-Click%20to%20Play-blue?style=for-the-badge&logo=google-drive)](https://drive.google.com/file/d/17gbuT1lgp1bEgJx6FCS_MepnemAq2nE2/view?usp=sharing)
 
 *(Hosted on Google Drive for high-quality streaming)*
-
----
-
-## 📥 Downloadable Version (Optional)
-
-If you want the original 88 MB screen recording, you can download it here:
-
-➡️ **[Download entra-okta-demo.mov](./entra-okta-demo.mov)**
 
 ---
 
@@ -90,7 +82,6 @@ https://yourdomain.okta.com/oauth2/v1/authorize?client_id=YOUR_CLIENT_ID&respons
 
 ## Included Assets
 - Google Drive streaming version of the demo video  
-- Optional `.mov` downloadable version  
 - This README with architecture and configuration details
 
 ---
